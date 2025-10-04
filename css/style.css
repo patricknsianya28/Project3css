@@ -1,0 +1,82 @@
+body{
+    background-color: #f3f1f2;
+    font-family: 'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
+    font-size: 18pix;
+    font-weight: bold;
+    color: black;
+
+    .heading{
+        color: rgb(22, 2, 68);
+        
+    }
+    
+}
+
+.heading{
+    color: rgba(20, 17, 235, 0.76);
+}
+
+#menu{
+    background-color: rgb(2, 2, 22);
+    width: auto;
+    height: 50px;
+    color: white;
+    padding: 10px 10PX;
+    text-align: right;
+    border-radius: 10px;
+}
+#menu a{
+    text-decoration: none;
+    color: white;
+    font-weight: 600;
+    background-color: blue;
+    padding: 10px 30px;
+    border-radius: 5px;
+    margin: 2px;
+}
+#menu a:hover{
+    background-color: blueviolet;
+}
+#hero{
+    background-color: rgb(61, 37, 194);
+    width: auto;
+    height: 300px;
+    border-radius: 5px;
+    margin-top: 5px;
+    text-align: center;
+    padding: 100px;
+}
+#hero h1{
+    color: white;
+    font-size: 60px;
+}
+#hero p{
+    color: white;
+    font-size: 30px;
+}
+#hero a{
+    background-color: rgb(3, 3, 116);
+    text-decoration: none;
+    color: white;
+    padding: 10px;
+    border-radius: 5px;
+}
+#hero a:hover{
+    background-color: rgb(146, 146, 196);
+}
+#courses{
+    margin-top: 30px;
+
+}
+#courses h1{
+    text-align: center;
+    color: rgb(1, 1, 22);
+    margin-bottom: 20px;
+}
+#courses img{
+    height: 200px;
+    margin: 0px 10px;
+    border-radius: 5px;
+}
+
+
